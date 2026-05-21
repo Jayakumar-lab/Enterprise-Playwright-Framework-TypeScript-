@@ -1,32 +1,10 @@
-<testsuites id="" name="" tests="5" failures="0" skipped="5" errors="0" time="0.17692700000000003">
-<testsuite name="accessibility\axe.spec.ts" timestamp="2026-05-21T13:53:34.232Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="@accessibility axe › homepage has no obvious accessibility violations (smoke)" classname="accessibility\axe.spec.ts">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="api\health.spec.ts" timestamp="2026-05-21T13:53:34.232Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="@api @smoke health endpoint › GET /api/health returns 2xx (or ok=false when schema differs)" classname="api\health.spec.ts">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="component\sampleComponent.spec.ts" timestamp="2026-05-21T13:53:34.232Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="@component sample › smoke: component can mount in isolation page (placeholder harness)" classname="component\sampleComponent.spec.ts">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="ui\automationExercise.spec.ts" timestamp="2026-05-21T13:53:34.232Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="@ui @smoke automationexercise › homepage loads (smoke)" classname="ui\automationExercise.spec.ts">
-<skipped>
-</skipped>
-</testcase>
-</testsuite>
-<testsuite name="visual\visualSnapshot.spec.ts" timestamp="2026-05-21T13:53:34.232Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="@visual snapshot › homepage main header matches snapshot (smoke)" classname="visual\visualSnapshot.spec.ts">
-<skipped>
-</skipped>
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="8.588346">
+<testsuite name="ui\automationExercise.spec.ts" timestamp="2026-05-21T14:49:30.625Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.877" errors="0">
+<testcase name="@ui @smoke automationexercise › homepage loads (smoke)" classname="ui\automationExercise.spec.ts" time="6.877">
+<system-out>
+<![CDATA[Automation Exercise
+]]>
+</system-out>
 </testcase>
 </testsuite>
 </testsuites>

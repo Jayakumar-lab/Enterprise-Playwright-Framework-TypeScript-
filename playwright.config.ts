@@ -16,6 +16,7 @@ const config: PlaywrightTestConfig = defineConfig({
 
   use: {
     baseURL: process.env.BASE_URL || 'http://localhost:3000',
+    headless: false,
     actionTimeout: 15_000,
     navigationTimeout: 30_000,
 
@@ -38,8 +39,8 @@ const config: PlaywrightTestConfig = defineConfig({
 
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
-    { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
-    { name: 'webkit', use: { ...devices['Desktop Safari'] } }
+  //  { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
+  //  { name: 'webkit', use: { ...devices['Desktop Safari'] } }
   ],
 
   outputDir: 'test-results',

@@ -7,6 +7,7 @@
   "scripts": {
     "test": "playwright test",
     "test:smoke": "playwright test --grep @smoke",
+    "test:ui": "playwright test --grep @ui",
     "test:regression": "playwright test --grep @regression",
     "test:api": "playwright test --grep @api",
     "test:component": "playwright test --grep @component",
