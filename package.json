@@ -1,0 +1,60 @@
+{
+  "name": "mcp-playwright-enterprise",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:api": "playwright test --grep @api",
+    "test:component": "playwright test --grep @component",
+    "test:accessibility": "playwright test --grep @a11y",
+    "test:visual": "playwright test --grep @visual",
+    "test:ci": "playwright test --reporter=line",
+
+    "lint": "eslint . --max-warnings=0",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "format": "prettier --write .",
+
+    "prepare": "husky",
+    "postinstall": "node scripts/ensure-playwright-browsers.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@commitlint/cli": "^19.6.0",
+    "@commitlint/config-conventional": "^19.6.0",
+    "@eslint/js": "^9.17.0",
+    "@playwright/test": "^1.48.2",
+    "@playwright/mcp": "^1.0.0",
+    "@types/node": "^22.10.2",
+    "axe-core": "^4.10.3",
+    "commitlint": "^19.6.0",
+    "eslint": "^9.17.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-plugin-unused-imports": "^4.1.0",
+    "husky": "^9.0.11",
+    "jest-environment-jsdom": "^29.7.0",
+    "lint-staged": "^15.2.10",
+    "lint-staged-git-diff": "^1.1.4",
+    "lint-staged": "^15.2.10",
+    "prettier": "^3.4.2",
+    "schema-utils": "^3.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3",
+    "uuid": "^10.0.0",
+    "zod": "^3.24.1"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": [
+      "npm run lint:fix"
+    ]
+  },
+  "commitlint": {
+    "extends": ["@commitlint/config-conventional"]
+  }
+}
+
